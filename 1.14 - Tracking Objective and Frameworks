@@ -7,3 +7,11 @@ Identify KPIs: Select metrics that define success tailored to the business type
 Measurement Plan: Define BRD/FRD
 
 Choose Analytical Tools
+Select tools that enable comprehensive tracking, data management, and analysis.
+Google Analytics 4 (GA4): Event-based tracking for user behavior across web/mobile.
+Google Tag Manager (GTM): Deploy and manage analytics/marketing tags.
+BigQuery (GCP): Store and analyze raw GA4 data; supports advanced querying, modeling, and dashboard creation.
+CRM/SFMC/Data Cloud: Customer data integration/ Data Modeling and Transformation
+AWS (Optional): Use S3 for storage, Lambda for event-driven processing, or Redshift for querying—ideal for hybrid cloud setups.
+Snowflake or Databricks:  Data warehouse system, Data Models, Curated Dataset
+Power BI/ Tableau - Business Intelligence, Data Visualization & Reporting, Analysis
