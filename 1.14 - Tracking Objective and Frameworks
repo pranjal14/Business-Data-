@@ -17,3 +17,10 @@ Snowflake or Databricks:  Data warehouse system, Data Models, Curated Dataset
 Power BI/ Tableau - Business Intelligence, Data Visualization & Reporting, Analysis
 
 3. Set up Data Collection/Ingestion from multiple sources (Behavioral, Customer & Operational) - GA4, CRM, File Uploads, Marketing channels etc.
+Install GA4 Tracking Code for Web Tracking.
+Configure GTM Tags for Event Tracking on web experiences.
+Collect customer data from CRM and other operational systems
+Enable GA4-CRM/CDP (Web and Customer) Integration in GCP.
+Set Up AWS Data Pipelines (if used): Use tools like AWS Glue, Lambda, or Data Pipeline to ingest data from GA or third-party sources into your cloud environment.
+Use Salesforce Data 360 for modelling and transforming customer data from CRM.
+Load data in Snowflake from multiple sources for unification. (There is Bi-directional flow of data between snowflake and other platforms based on the need and purpose.)
