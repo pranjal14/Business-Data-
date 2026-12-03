@@ -15,3 +15,5 @@ CRM/SFMC/Data Cloud: Customer data integration/ Data Modeling and Transformation
 AWS (Optional): Use S3 for storage, Lambda for event-driven processing, or Redshift for querying—ideal for hybrid cloud setups.
 Snowflake or Databricks:  Data warehouse system, Data Models, Curated Dataset
 Power BI/ Tableau - Business Intelligence, Data Visualization & Reporting, Analysis
+
+3. Set up Data Collection/Ingestion from multiple sources (Behavioral, Customer & Operational) - GA4, CRM, File Uploads, Marketing channels etc.
