@@ -26,3 +26,6 @@ Use Salesforce Data 360 for modelling and transforming customer data from CRM.
 Load data in Snowflake from multiple sources for unification. (There is Bi-directional flow of data between snowflake and other platforms based on the need and purpose.)
 
 4. Configure Data Environments/ Data Governance
+Create separate environments for development, staging, and production
+Set up data access controls and permissions
+Ensure data compliance with regulations (e.g., GDPR, CCPA)
