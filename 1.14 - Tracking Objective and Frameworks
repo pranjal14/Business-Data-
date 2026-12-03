@@ -24,3 +24,5 @@ Enable GA4-CRM/CDP (Web and Customer) Integration in GCP.
 Set Up AWS Data Pipelines (if used): Use tools like AWS Glue, Lambda, or Data Pipeline to ingest data from GA or third-party sources into your cloud environment.
 Use Salesforce Data 360 for modelling and transforming customer data from CRM.
 Load data in Snowflake from multiple sources for unification. (There is Bi-directional flow of data between snowflake and other platforms based on the need and purpose.)
+
+4. Configure Data Environments/ Data Governance
