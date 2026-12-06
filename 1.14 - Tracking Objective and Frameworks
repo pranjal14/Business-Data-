@@ -29,3 +29,5 @@ Load data in Snowflake from multiple sources for unification. (There is Bi-direc
 Create separate environments for development, staging, and production
 Set up data access controls and permissions
 Ensure data compliance with regulations (e.g., GDPR, CCPA)
+
+5. Document Implementation
