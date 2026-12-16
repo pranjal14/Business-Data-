@@ -2,3 +2,7 @@
 Data enablement is the process of preparing and structuring data so it can be accurately captured, understood, and utilized across systems. It involves defining what data to track, identifying its source, and ensuring consistent formatting and labeling.
 Data Layer Implementation
 Purpose: The data layer is a temporary storage structure that holds information needed to capture and send analytics events (e.g., to Google Analytics, Adobe Analytics).
+Workflow:
+When a relevant user interaction occurs (e.g., page load, button click, modal view), the corresponding event data is pushed to the data layer.
+Google Tag Manager (GTM) listens for these pushes and uses the captured information to send analytics events to GA.
+Technical Definition: The data layer is a global JavaScript array of objects. Each user interaction triggers a push of an “event” object containing relevant data properties.
