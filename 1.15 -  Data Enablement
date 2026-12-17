@@ -6,3 +6,6 @@ Workflow:
 When a relevant user interaction occurs (e.g., page load, button click, modal view), the corresponding event data is pushed to the data layer.
 Google Tag Manager (GTM) listens for these pushes and uses the captured information to send analytics events to GA.
 Technical Definition: The data layer is a global JavaScript array of objects. Each user interaction triggers a push of an “event” object containing relevant data properties.
+
+
+CRM – Customer Data Capture
