@@ -14,3 +14,7 @@ Configure standard and custom objects (e.g., Customer, Account, Contact, Lead, O
 Configure CRM forms, fields, and workflows to capture customer details during registration, onboarding, sales, and service interactions.
 Enable record-level event tracking through workflow triggers, change-data events, or webhooks to capture customer creation, updates, and status changes.
 Use REST APIs, platform connectors, or middleware to extract and transmit customer records and interaction data to downstream data platforms.
+
+
+ERP (Enterprise Resource Planning ) – Operational Data Capture
+How it is done:
