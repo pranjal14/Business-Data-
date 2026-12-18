@@ -18,3 +18,7 @@ Use REST APIs, platform connectors, or middleware to extract and transmit custom
 
 ERP (Enterprise Resource Planning ) – Operational Data Capture
 How it is done:
+Configure master data structures such as Customer Master, Vendor Master, Product Master, and Account Master, along with transactional objects such as Orders, Invoices, Payments, and Contracts.
+Enable relevant business transaction events and change logs to capture operational activities, record updates, and financial transactions.
+Configure ERP integration interfaces using REST/SOAP APIs, OData services, IDocs (SAP), or database connectors, depending on the ERP platform.
+Implement scheduled or event-driven data extraction to transfer master and transactional data into the central data platform.
