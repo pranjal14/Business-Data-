@@ -24,3 +24,9 @@ Configure ERP integration interfaces using REST/SOAP APIs, OData services, IDocs
 Implement scheduled or event-driven data extraction to transfer master and transactional data into the central data platform.
 
 Typical Technical Mechanisms
+REST / SOAP APIs: Used to extract and exchange customer master records, account details, transactions, and other operational data between CRM/ERP applications and downstream data platforms.
+Webhooks and Event Triggers: Configured to automatically capture specific business events, such as customer registration, account creation, contract updates, order placement, and payment processing, and trigger data transmission.
+Change Data Capture (CDC): Used to track database-level changes, including new records, updates, and deletions, enabling incremental data extraction without repeatedly transferring entire datasets.
+OData Services / IDocs: Used particularly in SAP environments to expose ERP business data and transfer master and transactional records through standardised interfaces.
+Middleware and Integration Platforms: Tools such as MuleSoft, Dell Boomi, and Azure Logic Apps facilitate connectivity, data mapping, transformation, and synchronisation across CRM, ERP, and other operational applications.
+Scheduled ETL/ELT Pipelines: Configured to periodically extract customer master data, financial transactions, orders, invoices, and other operational records and transfer them to centralised data platforms such as Snowflake.
