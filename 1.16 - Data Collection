@@ -5,3 +5,5 @@ Data Collection in Google Analytics 4 (Web Data): https://www.analyticsmania.com
 Data Collection in CRM/CDP: CRM and CDP systems collect customer-level data from multiple touchpoints to build a unified customer profile. CRM data typically includes contact details, account information, communication history, and sales or support interactions. CDPs ingest broader multi-source data—web/app events, transactional records, marketing engagements, and offline inputs—and use identity resolution to link these interactions to a single user.This consolidated data enables accurate segmentation, personalization, and analytics across business and marketing workflows
 
 CRM (Customer Relationship Management)
+A CRM system (e.g., Salesforce, HubSpot) is mainly used to manage customer interactions and relationships. It stores first-party customer data like contact details, leads, opportunities, sales activities, support tickets, and communication history.
+In data ingestion: CRM acts as a structured source system, from which customer and transactional data is ingested into data warehouses (Snowflake, BigQuery) for reporting, customer analysis, and revenue insights.
