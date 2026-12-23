@@ -9,3 +9,5 @@ A CRM system (e.g., Salesforce, HubSpot) is mainly used to manage customer inter
 In data ingestion: CRM acts as a structured source system, from which customer and transactional data is ingested into data warehouses (Snowflake, BigQuery) for reporting, customer analysis, and revenue insights.
 
 CDP (Customer Data Platform)
+A CDP (e.g., Data 360, Segment, Tealium) is designed to collect, unify, and activate customer data across multiple touchpoints—web, mobile apps, CRM, email, ads, and offline systems. It builds a single customer view by resolving identities across devices and channels.
+In data ingestion: CDPs act as a central data ingestion and orchestration layer, streaming clean, standardized event and user data into analytics tools, data lakes, and warehouses.
