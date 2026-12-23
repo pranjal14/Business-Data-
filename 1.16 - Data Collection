@@ -7,3 +7,5 @@ Data Collection in CRM/CDP: CRM and CDP systems collect customer-level data from
 CRM (Customer Relationship Management)
 A CRM system (e.g., Salesforce, HubSpot) is mainly used to manage customer interactions and relationships. It stores first-party customer data like contact details, leads, opportunities, sales activities, support tickets, and communication history.
 In data ingestion: CRM acts as a structured source system, from which customer and transactional data is ingested into data warehouses (Snowflake, BigQuery) for reporting, customer analysis, and revenue insights.
+
+CDP (Customer Data Platform)
