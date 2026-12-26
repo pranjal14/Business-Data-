@@ -3,3 +3,5 @@ Transferring data from Google Analytics 4 (GA4) or CRM to BigQuery is crucial fo
 Why Transfer Data from GA4 to BigQuery?
 Raw, Event-Level Data Access: GA4 offers aggregated reports, but BigQuery provides access to raw, unaggregated event-level data, allowing for more flexible and detailed analysis.
 Custom Analysis and Reporting: Perform custom queries (e.g., funnel analysis, cohort analysis) beyond the standard GA4 interface using SQL.
+
+Data Retention and Historical Storage: GA4 limits historical data retention (e.g., 14 months). In BigQuery, you can store data indefinitely.
