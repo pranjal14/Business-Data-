@@ -5,3 +5,4 @@ Raw, Event-Level Data Access: GA4 offers aggregated reports, but BigQuery provid
 Custom Analysis and Reporting: Perform custom queries (e.g., funnel analysis, cohort analysis) beyond the standard GA4 interface using SQL.
 
 Data Retention and Historical Storage: GA4 limits historical data retention (e.g., 14 months). In BigQuery, you can store data indefinitely.
+Integration with Other Data Sources: Combine GA4 data with CRM, marketing, sales, or product data already stored in BigQuery
