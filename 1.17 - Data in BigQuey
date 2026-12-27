@@ -6,3 +6,5 @@ Custom Analysis and Reporting: Perform custom queries (e.g., funnel analysis, co
 
 Data Retention and Historical Storage: GA4 limits historical data retention (e.g., 14 months). In BigQuery, you can store data indefinitely.
 Integration with Other Data Sources: Combine GA4 data with CRM, marketing, sales, or product data already stored in BigQuery
+
+Data from GA4, CRM, and CDP is stored separately, making it hard to get a complete picture of customers and performance. By bringing this data together in BigQuery, teams can centralize and analyze everything in one place, improve reporting accuracy, and gain clearer insights to support better decisions and customer experiences.
