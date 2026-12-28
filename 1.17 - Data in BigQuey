@@ -10,3 +10,4 @@ Integration with Other Data Sources: Combine GA4 data with CRM, marketing, sales
 Data from GA4, CRM, and CDP is stored separately, making it hard to get a complete picture of customers and performance. By bringing this data together in BigQuery, teams can centralize and analyze everything in one place, improve reporting accuracy, and gain clearer insights to support better decisions and customer experiences.
 
 How to Transfer Data from GA4 to BigQuery
+Step 1: Set Up BigQuery Project
