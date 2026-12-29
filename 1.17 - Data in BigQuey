@@ -16,3 +16,5 @@ Go to Google Cloud Console
 Create a GCP project (if not already created).
 Enable BigQuery API for the project.
 Set up billing (mandatory for GA4 export).
+
+Step 2: Link GA4 Property to BigQuery
