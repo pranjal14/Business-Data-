@@ -32,3 +32,10 @@ analytics_<property_id>.events_YYYYMMDD
 Each row in the table represents a single event, with nested fields for parameters, user properties, device info, etc.
 
 Step 4: Query & Analyze
+Use SQL in BigQuery to run custom queries:
+SELECT event_name, COUNT(*) 
+FROM `project.dataset.events_*` 
+WHERE _TABLE_SUFFIX BETWEEN '20240501' AND '20240525'
+GROUP BY event_name
+ORDER BY 2 DESC;
+You can also connect BigQuery to Power BI, Looker, or Data Studio for dashboarding.
