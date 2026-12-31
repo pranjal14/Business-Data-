@@ -30,3 +30,5 @@ GA4 exports event-based data to BigQuery in daily tables.
 Tables follow the pattern:
 analytics_<property_id>.events_YYYYMMDD
 Each row in the table represents a single event, with nested fields for parameters, user properties, device info, etc.
+
+Step 4: Query & Analyze
